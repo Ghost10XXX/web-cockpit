@@ -1,0 +1,6 @@
+{
+  "name": "web-cockpit",
+  "version": "0.1.0",
+  "description": "Interactive live web browsing: drive a visible Chrome window (separate instance, fresh profile, CDP debug port) to navigate, click, type, and search the web in real time, with every error logged to a dated markdown report",
+  "keywords": ["web", "browser", "preview", "live", "playwright", "chrome-devtools", "search"]
+}
